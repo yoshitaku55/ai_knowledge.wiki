@@ -1,7 +1,7 @@
 # AIナレッジ
 
 ## はじめに
-[はじめに](../Introduction)
+[はじめに](./Introduction)
 
 ## AI概要
 
